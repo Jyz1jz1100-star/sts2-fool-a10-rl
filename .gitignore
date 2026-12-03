@@ -1,0 +1,31 @@
+# Secrets & local env
+.env
+.env.*
+*.key
+*.pem
+configs/runtime.local.json
+
+# Python / .NET build artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.venv-ml/
+.tools/
+.pytest_cache/
+.cache/
+bin/
+obj/
+
+# Large binaries, model checkpoints, and copyrighted game files
+*.pt
+*.pth
+*.pkl
+*.npz
+*.zip
+*.tar.gz
+*.dll
+*.pck
+runs/
+models/
+game/
+deliverables/

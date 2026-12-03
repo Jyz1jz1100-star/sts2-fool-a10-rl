@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Game>../../../vendor/alphadefect-game-v0.114.0</Game>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../native/NativeTelemetry.cs" Link="NativeTelemetry.cs" />
+    <Reference Include="Sts2Headless"><HintPath>$(FrozenEngine)</HintPath><Private>false</Private></Reference>
+    <Reference Include="sts2"><HintPath>$(Game)/sts2.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(Game)/0Harmony.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

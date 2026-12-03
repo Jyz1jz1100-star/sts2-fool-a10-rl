@@ -1,0 +1,39 @@
+{
+  "release": "v1.0.0",
+  "game_version": "v0.114.0",
+  "character": "FOOL",
+  "ascension": 10,
+  "obs_format": 29,
+  "files": [
+    {
+      "name": "student_s3_dr273_pool16.pt",
+      "size_bytes": 78576549,
+      "sha256": "2de94f0cd00e197ae686886b8426bea3665d2dd3cb08ceb6829b60a59ce0e995",
+      "role": "Single-Network 32-sim Champion (49.0% Fresh-200; base policy for s3_pool16_vens 50.0%/47.0%)"
+    },
+    {
+      "name": "student_s4_dr273_pure16.pt",
+      "size_bytes": 78576741,
+      "sha256": "1aadc20f1cfa445da6cf9a68e64f725d33756fd58e66aa119f1b7e7601e81bf4",
+      "role": "Pure Greedy 0-search Champion (43.0% Fresh-200 / 47.5% CF-200 / 42.0% Dual200)"
+    },
+    {
+      "name": "soup_s3_postramp.pt",
+      "size_bytes": 78576664,
+      "sha256": "47ba7c4fd5eb05670a34019b921ef26a181d1c22b76648f5e703ac4e902b55dc",
+      "role": "Weight Soup Pure Greedy Champion (43.5% Fresh-200 / 42.5% CF-200)"
+    },
+    {
+      "name": "value_heads_s3_ema4.zip",
+      "size_bytes": 314289818,
+      "sha256": "3607885bc7e5c17dcaac79c853bff483ddafda07645e564e183c2af4596c1bd1",
+      "role": "4 Stage-3 EMA value heads (ema_v032000/32400/32800/33200) for s3_pool16_vens 50.0%/47.0% overall champion"
+    },
+    {
+      "name": "telemetry_god50_dual200.zip",
+      "size_bytes": 1539153,
+      "sha256": "51b4446b27b1df67b1947ec786ed488fd48c46b013dbdee51584ea6edf22a727",
+      "role": "Full 200+200 video-grade telemetry.jsonl on FE11431000..FE11431199 (0 errors)"
+    }
+  ]
+}

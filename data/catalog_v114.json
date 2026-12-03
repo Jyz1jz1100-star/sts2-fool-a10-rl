@@ -1,0 +1,4601 @@
+[
+  {
+    "card_id": "ALL_IS_WELL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "All Is Well",
+    "name_zhs": "万事无忧",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你生成一张[gold]悲伤[/gold]时，获得4点[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "每当你生成一张[gold]悲伤[/gold]时，获得6点[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "upgrade",
+    "v114_diff": {
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "AllIsWellPower": 5
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "AllIsWellPower": 6
+          }
+        }
+      }
+    },
+    "vocab_index": 2287,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ALL_IS_WELL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/all_is_well.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ANGUISH",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Anguish",
+    "name_zhs": "苦闷",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成6点伤害。\n你每在这场战斗中生成过一张[gold]悲伤[/gold]，造成的伤害就增加6。",
+    "desc_upgraded_zhs": "造成7点伤害。\n你每在这场战斗中生成过一张[gold]悲伤[/gold]，造成的伤害就增加7。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "zhs.title": {
+          "v1130_sha256": "556ff89a31eb2e103605ab4f8c27f54004158bdef97ff323132085ee3ef8b195",
+          "v1140_sha256": "1a316bed815f8e60883f197964bb7cf5a92730d35fde46b401b7d3d724301656"
+        }
+      }
+    },
+    "vocab_index": 2289,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ANGUISH.png",
+    "image_source": "images/packed/card_portraits/fool/beta/anguish.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ARCHERY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Archery",
+    "name_zhs": "箭术",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的回合开始时，获得6点[gold]瞄准[/gold]。",
+    "desc_upgraded_zhs": "在你的回合开始时，获得8点[gold]瞄准[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "rarity、vars、upgrade",
+    "v114_diff": {
+      "rarity": {
+        "v113": "Uncommon",
+        "v114": "Rare"
+      },
+      "vars": {
+        "v113": {
+          "AimPower": 4
+        },
+        "v114": {
+          "AimPower": 6
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "AimPower": 5
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "AimPower": 8
+          }
+        }
+      }
+    },
+    "vocab_index": 2290,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ARCHERY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/archery.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ARROW_STAB",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Arrow Stab",
+    "name_zhs": "箭矢戳击",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成13点伤害。\n获得6点[gold]瞄准[/gold]。",
+    "desc_upgraded_zhs": "造成15点伤害。\n获得8点[gold]瞄准[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "cost、vars、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "cost": {
+        "v113": 1,
+        "v114": 2
+      },
+      "vars": {
+        "v113": {
+          "Damage": 9
+        },
+        "v114": {
+          "Damage": 13,
+          "AimPower": 6
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 12
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 15,
+            "AimPower": 8
+          }
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:ArrowCmd.PlayerHasAnyArrows",
+          "cmd:AttackCommand.Execute",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:CardPileCmd.Add",
+          "cmd:CardSelectCmd.FromCombatPile",
+          "cmd:DamageCmd.Attack",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ],
+        "v114": [
+          "cmd:AttackCommand.Execute",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:DamageCmd.Attack",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:POWER.AIM_POWER"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "97ea8fc2ec3d788da614bdc5a148478b013500b2006b153c1498ee3e45da54b3",
+          "v1140_sha256": "7bc88ddfd09e2faeb8d9ae8a631c7baefb617c08e802d02c9a2bd55f06f24f09"
+        },
+        "zhs.description": {
+          "v1130_sha256": "6cdb57e6e804d09daed40a50a32fd9567bbf764eeb9cd862f8f0f80f0fa46f14",
+          "v1140_sha256": "c819c5f4d372369d24131c6976a7f5f85630aa5c9edf6d727b1cd931befd577d"
+        }
+      }
+    },
+    "vocab_index": 2291,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ARROW_STAB.png",
+    "image_source": "images/packed/card_portraits/fool/beta/arrow_stab.png",
+    "image_error": null
+  },
+  {
+    "card_id": "BLOSSOM_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Blossom Shot",
+    "name_zhs": "绽放射击",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支箭矢，造成11点伤害，并获得等同于所造成的伤害量的[gold]拉伸[/gold]。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支箭矢，造成14点伤害，并获得等同于所造成的伤害量的[gold]拉伸[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2292,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/BLOSSOM_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/blossom_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "BLOT_OUT_THE_SKY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Blot out the Sky",
+    "name_zhs": "遮天蔽日",
+    "cost_base": 1,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的[gold]手牌[/gold]中加入一张随机的[gold]发射[/gold]牌，这张牌在本回合可以免费打出。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "在你的[gold]手牌[/gold]中加入一张随机的[gold]发射[/gold]牌，这张牌在本回合可以免费打出。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "修复非愚者使用时不生成可发射卡的错误。",
+    "v114_diff": {
+      "signature": {
+        "v113": [
+          "cmd:CardPileCmd.AddGeneratedCardToCombat",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ],
+        "v114": [
+          "cmd:CardPileCmd.AddGeneratedCardToCombat",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD_POOL.FOOL_CARD_POOL"
+        ]
+      },
+      "patch_behavior": "修复非愚者使用时不生成可发射卡的错误。"
+    },
+    "vocab_index": 2293,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/BLOT_OUT_THE_SKY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/blot_out_the_sky.png",
+    "image_error": null
+  },
+  {
+    "card_id": "BOUNCE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Bounce",
+    "name_zhs": "弹跳",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得8点[gold]拉伸[/gold]。\n在你的下个回合开始时，将这张牌返回你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "获得11点[gold]拉伸[/gold]。\n在你的下个回合开始时，将这张牌返回你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "灵巧不再把该次效果刚赋予的拉伸叠加到同次格挡。",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "StretchPower": 10
+        },
+        "v114": {
+          "StretchPower": 8
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "StretchPower": 13
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "StretchPower": 11
+          }
+        }
+      },
+      "patch_behavior": "灵巧不再把该次效果刚赋予的拉伸叠加到同次格挡。"
+    },
+    "vocab_index": 2294,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/BOUNCE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/bounce.png",
+    "image_error": null
+  },
+  {
+    "card_id": "BOW_SMACK",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Bow Smack",
+    "name_zhs": "持弓猛击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成8点伤害。\n如果敌人处于[gold]扎穿[/gold]状态，获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "desc_upgraded_zhs": "造成11点伤害。\n如果敌人处于[gold]扎穿[/gold]状态，获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2295,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/BOW_SMACK.png",
+    "image_source": "images/packed/card_portraits/fool/beta/bow_smack.png",
+    "image_error": null
+  },
+  {
+    "card_id": "BRACE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Brace",
+    "name_zhs": "绷紧",
+    "cost_base": "X",
+    "cost_upgraded": "X",
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得8点[gold]瞄准[/gold]X次。",
+    "desc_upgraded_zhs": "获得11点[gold]瞄准[/gold]X次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2296,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/BRACE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/brace.png",
+    "image_error": null
+  },
+  {
+    "card_id": "BRIGHTEN_UP",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Brighten Up",
+    "name_zhs": "活跃气氛",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的[gold]手牌[/gold]中加入2张[gold]悲伤[/gold]。\n在你的[gold]手牌[/gold]中加入2张[gold]喜悦[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "在你的[gold]手牌[/gold]中加入2张[gold]悲伤[/gold]。\n在你的[gold]手牌[/gold]中加入3张[gold]喜悦[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2297,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/BRIGHTEN_UP.png",
+    "image_source": "images/packed/card_portraits/fool/beta/brighten_up.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CHO_BARBS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Cho Barbs",
+    "name_zhs": "啾 尖刺",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得8点[gold]格挡[/gold]。\n在本回合获得2点[gold]荆棘[/gold]。",
+    "desc_upgraded_zhs": "获得10点[gold]格挡[/gold]。\n在本回合获得3点[gold]荆棘[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Block": 7,
+          "ChoBarbsPower": 3
+        },
+        "v114": {
+          "Block": 8,
+          "ChoBarbsPower": 2
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 9,
+            "ChoBarbsPower": 4
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 10,
+            "ChoBarbsPower": 3
+          }
+        }
+      }
+    },
+    "vocab_index": 2298,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CHO_BARBS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/cho_barbs.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CHO_CHORUS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Cho Chorus",
+    "name_zhs": "啾 副歌",
+    "cost_base": 3,
+    "cost_upgraded": 3,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得14点[gold]格挡[/gold]。\n打出你[gold]手牌[/gold]中的所有“哇”和“叽”牌。",
+    "desc_upgraded_zhs": "获得18点[gold]格挡[/gold]。\n打出你[gold]手牌[/gold]中的所有“哇”和“叽”牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "修复自动打出哇 爆破时未触发双击。",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Block": 12
+        },
+        "v114": {
+          "Block": 14
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 3,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 15
+          }
+        },
+        "v114": {
+          "cost": 3,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 18
+          }
+        }
+      },
+      "patch_behavior": "修复自动打出哇 爆破时未触发双击。"
+    },
+    "vocab_index": 2299,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CHO_CHORUS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/cho_chorus.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CHO_FIRM",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Cho Firm",
+    "name_zhs": "啾 坚定",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得5点[gold]格挡[/gold]。\n如果你拥有[gold]箭矢[/gold]，再额外获得一次[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "获得7点[gold]格挡[/gold]。\n如果你拥有[gold]箭矢[/gold]，再额外获得一次[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Block": 6
+        },
+        "v114": {
+          "Block": 5
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 8
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 7
+          }
+        }
+      },
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "ce54dc63ea11b44e4c092556daebf7c41fef2c7e378c5c27172acd4919bf2257",
+          "v1140_sha256": "eca74395f2da5963d11c9e680b0d367ce67504249e4e32aa81c2f5b76e4c1b8a"
+        }
+      }
+    },
+    "vocab_index": 2300,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CHO_FIRM.png",
+    "image_source": "images/packed/card_portraits/fool/beta/cho_firm.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CHO_KI",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Cho Ki",
+    "name_zhs": "啾 叽",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得8点[gold]格挡[/gold]。\n重新获得花费的[gold]拉伸[/gold]。",
+    "desc_upgraded_zhs": "获得11点[gold]格挡[/gold]。\n重新获得花费的[gold]拉伸[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2301,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CHO_KI.png",
+    "image_source": "images/packed/card_portraits/fool/beta/cho_ki.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CHO_LIMBS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Cho Limbs",
+    "name_zhs": "啾 四肢",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得5点[gold]格挡[/gold]两次。\n如果你拥有[gold]哇 旋律[/gold]或[gold]叽 旋律[/gold]，则[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]耗能减少2。",
+    "desc_upgraded_zhs": "获得7点[gold]格挡[/gold]两次。\n如果你拥有[gold]哇 旋律[/gold]或[gold]叽 旋律[/gold]，则[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]耗能减少2。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2302,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CHO_LIMBS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/cho_limbs.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CHO_READY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Cho Ready",
+    "name_zhs": "啾 就绪",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得7点[gold]格挡[/gold]。\n获得3点[gold]瞄准[/gold]。",
+    "desc_upgraded_zhs": "获得9点[gold]格挡[/gold]。\n获得4点[gold]瞄准[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Block": 8,
+          "AimPower": 3
+        },
+        "v114": {
+          "Block": 7,
+          "AimPower": 3
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 11,
+            "AimPower": 5
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 9,
+            "AimPower": 4
+          }
+        }
+      }
+    },
+    "vocab_index": 2303,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CHO_READY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/cho_ready.png",
+    "image_error": null
+  },
+  {
+    "card_id": "CODA",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Coda",
+    "name_zhs": "终曲",
+    "cost_base": 6,
+    "cost_upgraded": 6,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成40点伤害。\n你拥有的每种[gold]旋律[/gold]会使这张牌的耗能减少2[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "desc_upgraded_zhs": "造成55点伤害。\n你拥有的每种[gold]旋律[/gold]会使这张牌的耗能减少2[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "be23f8c3a5dc1b274010c5d76a5230c8211d5cdb1ddf4097a8e9098083a8ef3e",
+          "v1140_sha256": "9005498a366d1b6be3f6f6b49b22413a5b3f53c2862bb11b582f881adebb0a41"
+        }
+      }
+    },
+    "vocab_index": 2304,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/CODA.png",
+    "image_source": "images/packed/card_portraits/fool/beta/coda.png",
+    "image_error": null
+  },
+  {
+    "card_id": "COMPOST",
+    "pool_type": "main",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "multiplayer_only",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Compost",
+    "name_zhs": "堆肥",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "当有敌人死亡时，所有玩家获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "desc_upgraded_zhs": "当有敌人死亡时，所有玩家获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2305,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/COMPOST.png",
+    "image_source": "images/packed/card_portraits/fool/beta/compost.png",
+    "image_error": null
+  },
+  {
+    "card_id": "COVERING_FIRE",
+    "pool_type": "main",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "multiplayer_only",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Covering Fire",
+    "name_zhs": "火力掩护",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你[gold]发射[/gold]时，盟友获得8点[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "每当你[gold]发射[/gold]时，盟友获得11点[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2306,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/COVERING_FIRE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/covering_fire.png",
+    "image_error": null
+  },
+  {
+    "card_id": "DEEP_STRETCH",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Deep Stretch",
+    "name_zhs": "深度拉伸",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得7点[gold]拉伸[/gold]。\n抽1张牌。",
+    "desc_upgraded_zhs": "获得10点[gold]拉伸[/gold]。\n抽1张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2308,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/DEEP_STRETCH.png",
+    "image_source": "images/packed/card_portraits/fool/beta/deep_stretch.png",
+    "image_error": null
+  },
+  {
+    "card_id": "DEFEND_FOOL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "starting_deck",
+    "rarity": "Basic",
+    "card_type": "Skill",
+    "name_en": "Defend",
+    "name_zhs": "防御",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得5点[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "获得8点[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2309,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/DEFEND_FOOL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/defend_fool.png",
+    "image_error": null
+  },
+  {
+    "card_id": "DISLIKE_YOU",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Dislike You",
+    "name_zhs": "不喜欢你",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成8点伤害。\n这名敌人在本回合从[gold]射击[/gold]中额外受到50%伤害。",
+    "desc_upgraded_zhs": "造成9点伤害。\n这名敌人在本回合从[gold]射击[/gold]中额外受到75%伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2311,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/DISLIKE_YOU.png",
+    "image_source": "images/packed/card_portraits/fool/beta/dislike_you.png",
+    "image_error": null
+  },
+  {
+    "card_id": "DIVINE_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "ancient",
+    "rarity": "Ancient",
+    "card_type": "Attack",
+    "name_en": "Divine Shot",
+    "name_zhs": "神力射击",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]保留[/gold]。\n[gold]发射[/gold]一支[gold]箭矢[/gold]造成40点伤害。",
+    "desc_upgraded_zhs": "[gold]保留[/gold]。\n[gold]发射[/gold]一支[gold]箭矢[/gold]造成50点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2312,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/DIVINE_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/divine_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ECSTASY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Ecstasy",
+    "name_zhs": "狂喜",
+    "cost_base": 2,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的回合开始时，将你[gold]手牌[/gold]中的随机1张[gold]悲伤[/gold][gold]变化[/gold]为[gold]喜悦[/gold]。",
+    "desc_upgraded_zhs": "在你的回合开始时，将你[gold]手牌[/gold]中的随机1张[gold]悲伤[/gold][gold]变化[/gold]为[gold]喜悦[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2313,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ECSTASY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ecstasy.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ENCORE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Encore",
+    "name_zhs": "安可",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。\n抽2张牌。\n你在本回合只能再打出1张牌。",
+    "desc_upgraded_zhs": "获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。\n抽3张牌。\n你在本回合只能再打出1张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "65b6b0b3e7a3e71a5dade3d6adf130eb0c33f919f62a76c21cf4bdf1e16c4c7f",
+          "v1140_sha256": "36b6bffcbcb10727daca7462582e98c6a4d73cc257019219a8de8bbb968b154c"
+        }
+      }
+    },
+    "vocab_index": 2314,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ENCORE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/encore.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ENNUI",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Ennui",
+    "name_zhs": "倦怠",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的回合开始时，在你的[gold]手牌[/gold]中加入1张[gold]悲伤[/gold]并额外抽2张牌。",
+    "desc_upgraded_zhs": "在你的回合开始时，在你的[gold]手牌[/gold]中加入1张[gold]悲伤[/gold]并额外抽3张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2315,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ENNUI.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ennui.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ENRAPTURE",
+    "pool_type": "main",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "multiplayer_only",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Enrapture",
+    "name_zhs": "欣喜若狂",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "给另一名玩家6点[gold]活力[/gold]和6点[gold]拉伸[/gold]。",
+    "desc_upgraded_zhs": "给另一名玩家9点[gold]活力[/gold]和9点[gold]拉伸[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2316,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ENRAPTURE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/enrapture.png",
+    "image_error": null
+  },
+  {
+    "card_id": "ENSEMBLE",
+    "pool_type": "main",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "multiplayer_only",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Ensemble",
+    "name_zhs": "大合唱",
+    "cost_base": 3,
+    "cost_upgraded": 3,
+    "max_upgrade": 1,
+    "desc_base_zhs": "接下来4张其他玩家打出的牌[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]耗能为0。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "接下来5张其他玩家打出的牌[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]耗能为0。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "修复带额外打出次数的牌错误地扣除多次效果层数。",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "7b354504abede213563bbabac268ca629a1fb19422b8dab9920b12e269294950",
+          "v1140_sha256": "98547a26cf560f64950d48d872727766b3df3253560f7a2e8a02da9781f50488"
+        },
+        "zhs.description": {
+          "v1130_sha256": "00d470c0adcef77f105176018526887a5894dad1a792b1af1817274a1b41555a",
+          "v1140_sha256": "a8f387283c3dce30700977b78077d146cf25794a1fde1e1fb4734ca30333be60"
+        }
+      },
+      "patch_behavior": "修复带额外打出次数的牌错误地扣除多次效果层数。"
+    },
+    "vocab_index": 2317,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/ENSEMBLE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ensemble.png",
+    "image_error": null
+  },
+  {
+    "card_id": "EPIC_RETRIEVAL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Epic Retrieval",
+    "name_zhs": "取箭神技",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成15点伤害。\n如果这张牌让一支[gold]箭矢[/gold][gold]松脱[/gold]，则获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "desc_upgraded_zhs": "造成20点伤害。\n如果这张牌让一支[gold]箭矢[/gold][gold]松脱[/gold]，则获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2318,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/EPIC_RETRIEVAL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/epic_retrieval.png",
+    "image_error": null
+  },
+  {
+    "card_id": "EXPLOSIVE_ARROWS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Explosive Arrows",
+    "name_zhs": "爆炸箭矢",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "当你[gold]扎穿[/gold]一名敌人时，对所有敌人造成8点伤害。",
+    "desc_upgraded_zhs": "当你[gold]扎穿[/gold]一名敌人时，对所有敌人造成11点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "rarity、vars、upgrade",
+    "v114_diff": {
+      "rarity": {
+        "v113": "Rare",
+        "v114": "Uncommon"
+      },
+      "vars": {
+        "v113": {
+          "ExplosiveArrowsPower": 6
+        },
+        "v114": {
+          "ExplosiveArrowsPower": 8
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "ExplosiveArrowsPower": 8
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "ExplosiveArrowsPower": 11
+          }
+        }
+      }
+    },
+    "vocab_index": 2319,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/EXPLOSIVE_ARROWS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/explosive_arrows.png",
+    "image_error": null
+  },
+  {
+    "card_id": "FLORESCENCE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Florescence",
+    "name_zhs": "怒放",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "选择你[gold]手牌[/gold]中的一张牌，将其[gold]变化[/gold]为[gold]全力射击[/gold]。",
+    "desc_upgraded_zhs": "选择你[gold]手牌[/gold]中的一张牌，将其[gold]变化[/gold]为[gold]全力射击+[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "cost、keywords、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "cost": {
+        "v113": 0,
+        "v114": 1
+      },
+      "keywords": {
+        "v113": [
+          "Exhaust"
+        ],
+        "v114": []
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {}
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {}
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:CardCmd.Exhaust",
+          "cmd:CardCmd.Upgrade",
+          "cmd:CardPileCmd.AddGeneratedCardToCombat",
+          "hook:OnPlay",
+          "ref:CARD.THE_SHOT"
+        ],
+        "v114": [
+          "cmd:CardCmd.Transform",
+          "cmd:CardCmd.Upgrade",
+          "cmd:CardSelectCmd.FromHand",
+          "hook:OnPlay",
+          "ref:CARD.THE_SHOT"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "eb70b4044794adcd32552da21bb88202932c31324599917e59000978d76dc25c",
+          "v1140_sha256": "1d27d6156d931e8675adddb12a9d7bd76dbb7f33f7a99e9a5674ab347ca419c6"
+        },
+        "zhs.description": {
+          "v1130_sha256": "2494ad8b7ea63d9e039f0c220f2553016928b10669599f9f800161f4f6dd6ea3",
+          "v1140_sha256": "178dd1765f197ea3f9e6376b3fc06d82f2de60f93e081efe074a829799cdf1ee"
+        }
+      }
+    },
+    "vocab_index": 2320,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/FLORESCENCE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/florescence.png",
+    "image_error": null
+  },
+  {
+    "card_id": "FOOLISH_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "starting_deck",
+    "rarity": "Basic",
+    "card_type": "Attack",
+    "name_en": "Foolish Shot",
+    "name_zhs": "愚蠢射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成15点伤害。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成20点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2321,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/FOOLISH_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/foolish_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "GROWTH",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Growth",
+    "name_zhs": "生长",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得8点[gold]格挡[/gold]。\n将你[gold]手牌[/gold]中的一张随机[gold]悲伤[/gold][gold]变化[/gold]为这张牌。",
+    "desc_upgraded_zhs": "获得11点[gold]格挡[/gold]。\n将你[gold]手牌[/gold]中的一张随机[gold]悲伤[/gold][gold]变化[/gold]为这张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "vars、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "CalculationBase": 0,
+          "CalculationExtra": 4,
+          "CalculatedStretch": 0
+        },
+        "v114": {
+          "Block": 8
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "CalculationBase": 0,
+            "CalculationExtra": 6,
+            "CalculatedStretch": 0
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 11
+          }
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:CardCmd.Exhaust",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD.SADNESS",
+          "ref:POWER.STRETCH_POWER"
+        ],
+        "v114": [
+          "cmd:CardCmd.Transform",
+          "cmd:CreatureCmd.GainBlock",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD.SADNESS"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "b68c39360a63902fe16298a3574a94448d5b5bdbc0390d22389cb90e5c5ad44e",
+          "v1140_sha256": "feb3bc7e123ec98309edba26733cbd26e8bc027bce2d06df0ba95c870dd31ca1"
+        },
+        "zhs.description": {
+          "v1130_sha256": "85bc497d3f918beb812cc4c03291faca33f364094d5a9348eb62154c67fc7c3d",
+          "v1140_sha256": "c9355a24189cccb4979634b7bca8f41e63ec0b69ae9ccd565902cd36a7e92acb"
+        }
+      }
+    },
+    "vocab_index": 2323,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/GROWTH.png",
+    "image_source": "images/packed/card_portraits/fool/beta/growth.png",
+    "image_error": null
+  },
+  {
+    "card_id": "HARMONIC_SHIELD",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Harmonic Shield",
+    "name_zhs": "和声之盾",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得4点[gold]格挡[/gold]）。\n你每有一种[gold]旋律[/gold]，额外获得4点[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "获得6点[gold]格挡[/gold]）。\n你每有一种[gold]旋律[/gold]，额外获得6点[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "CalculationBase": 0,
+          "CalculationExtra": 5,
+          "CalculatedBlock": 0
+        },
+        "v114": {
+          "CalculationBase": 4,
+          "CalculationExtra": 4,
+          "CalculatedBlock": 4
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "CalculationBase": 0,
+            "CalculationExtra": 7,
+            "CalculatedBlock": 0
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "CalculationBase": 6,
+            "CalculationExtra": 6,
+            "CalculatedBlock": 6
+          }
+        }
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "1312d14a39fa3d1d2d1b02ef1cedf5d1e44ef5f1eaf883a224eff7aded986242",
+          "v1140_sha256": "72247ff28df17148b23f7223cb39628f75b13664132b3afc2674bbe42c5d2481"
+        },
+        "zhs.description": {
+          "v1130_sha256": "6382f77d6fecd0a96c59291c4a564433ec6e3e179b1b3890ecbe91d98c9b92e4",
+          "v1140_sha256": "ad48e6e433015a7f0555f8942c3cb81b1ae4ee2136120c5021ec0ed7a0407e5e"
+        }
+      }
+    },
+    "vocab_index": 2324,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/HARMONIC_SHIELD.png",
+    "image_source": "images/packed/card_portraits/fool/beta/harmonic_shield.png",
+    "image_error": null
+  },
+  {
+    "card_id": "HEAVY_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Heavy Shot",
+    "name_zhs": "沉重射击",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成16点伤害。\n[gold]瞄准[/gold]对这张牌有3倍效果。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成17点伤害。\n[gold]瞄准[/gold]对这张牌有4倍效果。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "rarity、vars、upgrade",
+    "v114_diff": {
+      "rarity": {
+        "v113": "Common",
+        "v114": "Uncommon"
+      },
+      "vars": {
+        "v113": {
+          "Damage": 20,
+          "AimMultiplier": 2
+        },
+        "v114": {
+          "Damage": 16,
+          "AimMultiplier": 3
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 25,
+            "AimMultiplier": 2
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 17,
+            "AimMultiplier": 4
+          }
+        }
+      }
+    },
+    "vocab_index": 2325,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/HEAVY_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/heavy_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "HIDDEN_ROOTS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Hidden Roots",
+    "name_zhs": "潜伏根系",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的回合开始时，获得3点[gold]拉伸[/gold]。",
+    "desc_upgraded_zhs": "在你的回合开始时，获得4点[gold]拉伸[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2326,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/HIDDEN_ROOTS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/hidden_roots.png",
+    "image_error": null
+  },
+  {
+    "card_id": "HOBBLING_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Hobbling Shot",
+    "name_zhs": "蹒跚射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成13点伤害并施加1层[gold]虚弱[/gold]和[gold]易伤[/gold]。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成14点伤害并施加2层[gold]虚弱[/gold]和[gold]易伤[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2327,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/HOBBLING_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/hobbling_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "HONING",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Honing",
+    "name_zhs": "磨砺",
+    "cost_base": 3,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]箭矢[/gold]造成双倍伤害。",
+    "desc_upgraded_zhs": "[gold]箭矢[/gold]造成双倍伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "HoningPower": 50
+        },
+        "v114": {
+          "HoningPower": 100
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "HoningPower": 50
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "HoningPower": 100
+          }
+        }
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "e8374053817f69ede429f6059f000e3e89c1a3eefed9176290137a5e452957d6",
+          "v1140_sha256": "faa6043f3283ba6f9b28fef10d5148cc362f1e4d1b7232334db3e31ba4ebf8d9"
+        },
+        "zhs.description": {
+          "v1130_sha256": "324a934a9c5634b3f1baff32f12189cfaffbf0786064dc2103e70189390ef34c",
+          "v1140_sha256": "6d22e2279e5b85ea1ca8faa8971299626c8ac7512a34ecfefd3733b1f9562558"
+        }
+      }
+    },
+    "vocab_index": 2328,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/HONING.png",
+    "image_source": "images/packed/card_portraits/fool/beta/honing.png",
+    "image_error": null
+  },
+  {
+    "card_id": "JEST",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Jest",
+    "name_zhs": "说笑",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得15点[gold]格挡[/gold]。\n在你的[gold]手牌[/gold]中加入1张[gold]悲伤[/gold]。",
+    "desc_upgraded_zhs": "获得19点[gold]格挡[/gold]。\n在你的[gold]手牌[/gold]中加入1张[gold]悲伤[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Block": 14,
+          "Cards": 1
+        },
+        "v114": {
+          "Block": 15,
+          "Cards": 1
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 18,
+            "Cards": 1
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Block": 19,
+            "Cards": 1
+          }
+        }
+      }
+    },
+    "vocab_index": 2329,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/JEST.png",
+    "image_source": "images/packed/card_portraits/fool/beta/jest.png",
+    "image_error": null
+  },
+  {
+    "card_id": "KI_CHANT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Ki Chant",
+    "name_zhs": "叽 唱诵",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "查看你[gold]抽牌堆[/gold]顶的3张牌，选择1张放入你的[gold]手牌[/gold]，丢弃其余牌。",
+    "desc_upgraded_zhs": "查看你[gold]抽牌堆[/gold]顶的4张牌，选择1张放入你的[gold]手牌[/gold]，丢弃其余牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2333,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/KI_CHANT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ki_chant.png",
+    "image_error": null
+  },
+  {
+    "card_id": "KI_HOP",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Ki Hop",
+    "name_zhs": "叽 跳跃",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成7点伤害。\n如果敌人处于[gold]扎穿[/gold]状态，则抽2张牌。",
+    "desc_upgraded_zhs": "造成8点伤害。\n如果敌人处于[gold]扎穿[/gold]状态，则抽3张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2334,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/KI_HOP.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ki_hop.png",
+    "image_error": null
+  },
+  {
+    "card_id": "KI_REST",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Ki Rest",
+    "name_zhs": "叽 休止符",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "下回合获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。\n如果你拥有[gold]哇 旋律[/gold]或[gold]啾 旋律[/gold]，则在本回合[gold]保留[/gold]你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "下回合获得5[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。\n如果你拥有[gold]哇 旋律[/gold]或[gold]啾 旋律[/gold]，则在本回合[gold]保留[/gold]你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Energy": 5
+        },
+        "v114": {
+          "Energy": 4
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Energy": 6
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Energy": 5
+          }
+        }
+      }
+    },
+    "vocab_index": 2335,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/KI_REST.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ki_rest.png",
+    "image_error": null
+  },
+  {
+    "card_id": "KI_VERSE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Ki Verse",
+    "name_zhs": "叽 诗句",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "本回合你打出的下一张“哇”或“啾”牌会被额外打出一次。",
+    "desc_upgraded_zhs": "本回合你打出的下2张“哇”或“啾”牌会被额外打出一次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "重复打出效果仅适用于哇、啾牌，移除叽牌。",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "8fa67c17c61a731517ba10f87795ace5a76d4f7d9c7bc2ccf8afde64bbb7e737",
+          "v1140_sha256": "fbdda5969187900f6030204c963578757fd3d10e990100aa05dcadf07d10e62f"
+        },
+        "zhs.description": {
+          "v1130_sha256": "638659e1dc9764af58486e937156cf4a61c49c1d04d6e0e13795c7bdc807ddea",
+          "v1140_sha256": "e95194f56672f698ecd9fb98ee746a817dd7d64a1546e87626059d6342346ccd"
+        }
+      },
+      "patch_behavior": "重复打出效果仅适用于哇、啾牌，移除叽牌。"
+    },
+    "vocab_index": 2336,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/KI_VERSE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ki_verse.png",
+    "image_error": null
+  },
+  {
+    "card_id": "KI_WHIP",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Ki Whip",
+    "name_zhs": "叽 长鞭",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成5点伤害。\n下回合获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "desc_upgraded_zhs": "造成6点伤害。\n下回合获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2337,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/KI_WHIP.png",
+    "image_source": "images/packed/card_portraits/fool/beta/ki_whip.png",
+    "image_error": null
+  },
+  {
+    "card_id": "LOCKED_IN",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Locked In",
+    "name_zhs": "凝神",
+    "cost_base": 1,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "将你[gold]抽牌堆[/gold]中的一张[gold]发射[/gold]牌放入你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "将你[gold]抽牌堆[/gold]中的一张[gold]发射[/gold]牌放入你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2338,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/LOCKED_IN.png",
+    "image_source": "images/packed/card_portraits/fool/beta/locked_in.png",
+    "image_error": null
+  },
+  {
+    "card_id": "LOST_LUTE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "ancient",
+    "rarity": "Ancient",
+    "card_type": "Power",
+    "name_en": "Lost Lute",
+    "name_zhs": "失落鲁特琴",
+    "cost_base": 3,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你获得[gold]旋律[/gold]时，打出你[gold]抽牌堆[/gold]顶的牌。",
+    "desc_upgraded_zhs": "每当你获得[gold]旋律[/gold]时，打出你[gold]抽牌堆[/gold]顶的牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2339,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/LOST_LUTE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/lost_lute.png",
+    "image_error": null
+  },
+  {
+    "card_id": "LULLABY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Lullaby",
+    "name_zhs": "摇篮曲",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "当你获得所有[gold]旋律[/gold]时，获得12点[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "当你获得所有[gold]旋律[/gold]时，获得16点[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "升级不再获得固有，同时调整费用和格挡。",
+    "v114_diff": {
+      "cost": {
+        "v113": 0,
+        "v114": 1
+      },
+      "vars": {
+        "v113": {
+          "LullabyPower": 20
+        },
+        "v114": {
+          "LullabyPower": 12
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Innate"
+          ],
+          "vars": {
+            "LullabyPower": 20
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "LullabyPower": 16
+          }
+        }
+      },
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "9e3c2bccb84801a1b1ba2d5ecb61cbe7e3a84635d313dc3fe01b4daed5d0df86",
+          "v1140_sha256": "5877660b0ab17877558ab03677a8e1c70f8bdd636128fdf46638628bca9b8a5d"
+        }
+      },
+      "patch_behavior": "升级不再获得固有，同时调整费用和格挡。"
+    },
+    "vocab_index": 2340,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/LULLABY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/lullaby.png",
+    "image_error": null
+  },
+  {
+    "card_id": "MELODIC_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Melodic Shot",
+    "name_zhs": "旋律射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成12点伤害。\n你每拥有一种[gold]旋律[/gold]，就额外命中一次。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成14点伤害。\n你每拥有一种[gold]旋律[/gold]，就额外命中一次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "upgrade",
+    "v114_diff": {
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 13,
+            "CalculationBase": 1,
+            "CalculationExtra": 1,
+            "CalculatedHits": 1
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 14,
+            "CalculationBase": 1,
+            "CalculationExtra": 1,
+            "CalculatedHits": 1
+          }
+        }
+      }
+    },
+    "vocab_index": 2341,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/MELODIC_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/melodic_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "MOTIF",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Motif",
+    "name_zhs": "曲中意",
+    "cost_base": 2,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你获得[gold]旋律[/gold]时，抽1张牌。",
+    "desc_upgraded_zhs": "每当你获得[gold]旋律[/gold]时，抽1张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "rarity",
+    "v114_diff": {
+      "rarity": {
+        "v113": "Uncommon",
+        "v114": "Rare"
+      }
+    },
+    "vocab_index": 2344,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/MOTIF.png",
+    "image_source": "images/packed/card_portraits/fool/beta/motif.png",
+    "image_error": null
+  },
+  {
+    "card_id": "MOURNING_BLOW",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Mourning Blow",
+    "name_zhs": "悲痛一击",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成10点伤害。\n这张牌变化为[gold]悲伤[/gold]并返回你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "造成15点伤害。\n这张牌变化为[gold]悲伤[/gold]并返回你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2345,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/MOURNING_BLOW.png",
+    "image_source": "images/packed/card_portraits/fool/beta/mourning_blow.png",
+    "image_error": null
+  },
+  {
+    "card_id": "MYTHIC_FORM",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Mythic Form",
+    "name_zhs": "神话形态",
+    "cost_base": 3,
+    "cost_upgraded": 3,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]虚无[/gold]。\n在你的回合开始时，将一张随机[gold]塔罗牌[/gold]加入你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "在你的回合开始时，将一张随机[gold]塔罗牌[/gold]加入你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "新增虚无，升级移除虚无，生成的塔罗不再因本牌升级而升级。",
+    "v114_diff": {
+      "keywords": {
+        "v113": [],
+        "v114": [
+          "Ethereal"
+        ]
+      },
+      "signature": {
+        "v113": [
+          "cmd:CreatureCmd.TriggerAnim",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "ref:POWER.MYTHIC_FORM_POWER"
+        ],
+        "v114": [
+          "cmd:CreatureCmd.TriggerAnim",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:POWER.MYTHIC_FORM_POWER"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "a15082633ff085f9d1cd337e0b747dfced136a22973d3b666b4411bace11a24f",
+          "v1140_sha256": "2bcb5295c558b02e98cde9eba03b93b226f0f8340be98aca054073a56346e6eb"
+        },
+        "zhs.description": {
+          "v1130_sha256": "e15f1c530e7ae5d178289d745594df4e81c2866ea5defd6bc97fd37d5337d2e9",
+          "v1140_sha256": "a1be9afd5b3f448ba484bd976f9df4340f3771a3406d965547061db986312f28"
+        }
+      },
+      "patch_behavior": "新增虚无，升级移除虚无，生成的塔罗不再因本牌升级而升级。"
+    },
+    "vocab_index": 2346,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/MYTHIC_FORM.png",
+    "image_source": "images/packed/card_portraits/fool/beta/mythic_form.png",
+    "image_error": null
+  },
+  {
+    "card_id": "NAIL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Nail",
+    "name_zhs": "钉住",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "如果敌人处于[gold]扎穿[/gold]状态，则造成20点伤害并给予2层[gold]虚弱[/gold]和[gold]易伤[/gold]。",
+    "desc_upgraded_zhs": "如果敌人处于[gold]扎穿[/gold]状态，则造成25点伤害并给予3层[gold]虚弱[/gold]和[gold]易伤[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "a2683d8f011dc3972c182c90e3dfc5fbfb91b8f307b7ce2c376557702a949d87",
+          "v1140_sha256": "f2cdb6d741a4707618e016e0ec2604a2bd284b4988384b09b2fe209e196b0da0"
+        }
+      }
+    },
+    "vocab_index": 2348,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/NAIL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/nail.png",
+    "image_error": null
+  },
+  {
+    "card_id": "NOCK",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Nock",
+    "name_zhs": "搭箭",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得5点[gold]瞄准[/gold]。",
+    "desc_upgraded_zhs": "获得7点[gold]瞄准[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2349,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/NOCK.png",
+    "image_source": "images/packed/card_portraits/fool/beta/nock.png",
+    "image_error": null
+  },
+  {
+    "card_id": "OPTIMISM",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Optimism",
+    "name_zhs": "乐观",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]消耗[/gold]你[gold]手牌[/gold]中的所有[gold]悲伤[/gold]。\n每如此[gold]消耗[/gold]一张牌，抽1张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "[gold]消耗[/gold]你[gold]手牌[/gold]中的所有[gold]悲伤[/gold]。\n每如此[gold]消耗[/gold]一张牌，抽1张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "new",
+    "v114_diff_summary": "新增稀有技能，消耗手中悲伤并按张数抽牌，升级移除消耗。",
+    "v114_diff": {},
+    "vocab_index": 2557,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/OPTIMISM.png",
+    "image_source": "images/packed/card_portraits/fool/beta/optimism.png",
+    "image_error": null
+  },
+  {
+    "card_id": "PUNCH_OF_JOY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Punch of Joy",
+    "name_zhs": "喜悦之拳",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成14点伤害。\n将你[gold]手牌[/gold]中的1 张随机[gold]悲伤[/gold][gold]变化[/gold]为[gold]喜悦[/gold]。",
+    "desc_upgraded_zhs": "造成16点伤害。\n将你[gold]手牌[/gold]中的2 张随机[gold]悲伤[/gold][gold]变化[/gold]为[gold]喜悦[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Damage": 13
+        },
+        "v114": {
+          "Damage": 14,
+          "Cards": 1
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 17
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 16,
+            "Cards": 2
+          }
+        }
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "4b16a8f14fa6db6eb97689d185d2ff8b7a0eae51e5016ca5f044f7041b0ae136",
+          "v1140_sha256": "11a748b7960d23231ec499791fc1c327019568b1aa07d118965e9ce6df9e9259"
+        },
+        "zhs.description": {
+          "v1130_sha256": "67ac3b82a80f3e99946ff88de419107d626990bcdb7ae5ea8031d3a85ddf1c51",
+          "v1140_sha256": "7ced9115526dad92494ce2e32598d072eb6170909cea2434f8d1e0c9be47b913"
+        }
+      }
+    },
+    "vocab_index": 2350,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/PUNCH_OF_JOY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/punch_of_joy.png",
+    "image_error": null
+  },
+  {
+    "card_id": "QUICK_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Quick Shot",
+    "name_zhs": "快速射击",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成10点伤害。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成13点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2351,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/QUICK_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/quick_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "QUIETUS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Quietus",
+    "name_zhs": "寂灭",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "本回合，你的下一次[gold]射击[/gold]造成两倍伤害。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "本回合，你的下一次[gold]射击[/gold]造成三倍伤害。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "强化射击后不再毁掉箭矢。",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "993694fba35de75692985fa454c09486040c5a55fa210aafed6c00887fc3f98d",
+          "v1140_sha256": "a67189383fbb2aacb7a1a1bca521102d4966a3b9976d8b2cc7cb2fb806eea7fd"
+        },
+        "zhs.description": {
+          "v1130_sha256": "0be3ae65a7a0f94608691884a325f95effa93a3d0379b4af5bd22789c78f856b",
+          "v1140_sha256": "2346d845f8aa62206112f04159b846cd85deaee3a841750bfa7b993151a7c0e8"
+        }
+      },
+      "patch_behavior": "强化射击后不再毁掉箭矢。"
+    },
+    "vocab_index": 2352,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/QUIETUS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/quietus.png",
+    "image_error": null
+  },
+  {
+    "card_id": "QUIVER",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Quiver",
+    "name_zhs": "箭袋",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "额外获得1支[gold]箭矢[/gold]。",
+    "desc_upgraded_zhs": "[gold]固有[/gold]。\n额外获得1支[gold]箭矢[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "升级改为获得固有，原升级的额外箭矢移除。",
+    "v114_diff": {
+      "rarity": {
+        "v113": "Rare",
+        "v114": "Uncommon"
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Repeat": 2
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [
+            "Innate"
+          ],
+          "vars": {
+            "Repeat": 1
+          }
+        }
+      },
+      "patch_behavior": "升级改为获得固有，原升级的额外箭矢移除。"
+    },
+    "vocab_index": 2353,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/QUIVER.png",
+    "image_source": "images/packed/card_portraits/fool/beta/quiver.png",
+    "image_error": null
+  },
+  {
+    "card_id": "RAIN_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Rain Shot",
+    "name_zhs": "散雨射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成12点伤害。\n对所有其他敌人造成所造成的伤害。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成15点伤害。\n对所有其他敌人造成所造成的伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2354,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/RAIN_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/rain_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "RECALL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Skill",
+    "name_en": "Recall",
+    "name_zhs": "召回",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]保留[/gold]。\n如果敌人处于[gold]扎穿[/gold]状态，则使箭矢[gold]松脱[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "[gold]保留[/gold]。\n如果敌人处于[gold]扎穿[/gold]状态，则使箭矢[gold]松脱[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "cost、keywords、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "cost": {
+        "v113": 1,
+        "v114": 0
+      },
+      "keywords": {
+        "v113": [],
+        "v114": [
+          "Exhaust",
+          "Retain"
+        ]
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {}
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Retain"
+          ],
+          "vars": {}
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:ArrowCmd.CreatureIsImpaledByPlayersArrow",
+          "cmd:ArrowCmd.DislodgeArrow",
+          "cmd:CardPileCmd.Add",
+          "cmd:CardSelectCmd.FromCombatPile",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:POWER.IMPALED_POWER"
+        ],
+        "v114": [
+          "cmd:ArrowCmd.CreatureIsImpaledByPlayersArrow",
+          "cmd:ArrowCmd.DislodgeArrow",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:POWER.IMPALED_POWER"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "8c7d37bebd0c11bb9489abcf7348698661abea677b76233d096d73bfc3b1292a",
+          "v1140_sha256": "0e9f94e754442541df7cab26600b766138a46dac5bd44d40e963a7c51cfc447e"
+        },
+        "zhs.description": {
+          "v1130_sha256": "bde573481c24c9a345896c0376f3678ae326371b71de53273ae44dda65a9747e",
+          "v1140_sha256": "8971f3340d0337a64dcf6b095e69957743738d86f5aa44ca209331718e0dfd93"
+        }
+      }
+    },
+    "vocab_index": 2356,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/RECALL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/recall.png",
+    "image_error": null
+  },
+  {
+    "card_id": "REPEAT_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Repeat Shot",
+    "name_zhs": "重复射击",
+    "cost_base": "X",
+    "cost_upgraded": "X",
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成13点伤害X次。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成16点伤害X次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Damage": 15
+        },
+        "v114": {
+          "Damage": 13
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": -1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 20
+          }
+        },
+        "v114": {
+          "cost": -1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 16
+          }
+        }
+      }
+    },
+    "vocab_index": 2357,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/REPEAT_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/repeat_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "RHYTHM_STRIKE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Rhythm Strike",
+    "name_zhs": "节奏打击",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成4点伤害。\n你每拥有一种[gold]旋律[/gold]，就额外命中一次。",
+    "desc_upgraded_zhs": "造成5点伤害。\n你每拥有一种[gold]旋律[/gold]，就额外命中一次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2358,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/RHYTHM_STRIKE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/rhythm_strike.png",
+    "image_error": null
+  },
+  {
+    "card_id": "RUMMAGE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Rummage",
+    "name_zhs": "翻找",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "抽3张牌。\n在你的[gold]手牌[/gold]中加入一张[gold]悲伤[/gold]。",
+    "desc_upgraded_zhs": "抽4张牌。\n在你的[gold]手牌[/gold]中加入一张[gold]悲伤[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2359,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/RUMMAGE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/rummage.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SELF_DEPRECATE",
+    "pool_type": "main",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "multiplayer_only",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Self Deprecate",
+    "name_zhs": "自贬",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的[gold]手牌[/gold]中加入一张[gold]悲伤[/gold]。\n在所有盟友的[gold]手牌[/gold]中加入1张[gold]喜悦[/gold]。",
+    "desc_upgraded_zhs": "在你的[gold]手牌[/gold]中加入一张[gold]悲伤[/gold]。\n在所有盟友的[gold]手牌[/gold]中加入2张[gold]喜悦[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Joy": 2,
+          "Sadness": 1
+        },
+        "v114": {
+          "Joy": 1,
+          "Sadness": 1
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Joy": 3,
+            "Sadness": 1
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Joy": 2,
+            "Sadness": 1
+          }
+        }
+      },
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "dc4c279381559bdbca397b20e37efece6176432ad70856896b68eab862c8a2cd",
+          "v1140_sha256": "d057a927cf7e53e9718409939e418a89405beb2f1102562487d27ae235edb7ad"
+        }
+      }
+    },
+    "vocab_index": 2361,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SELF_DEPRECATE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/self_deprecate.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SERRATED_ARROWS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Serrated Arrows",
+    "name_zhs": "锯齿箭矢",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]扎穿[/gold]的敌人从你的攻击中受到的伤害增加50%。",
+    "desc_upgraded_zhs": "[gold]扎穿[/gold]的敌人从你的攻击中受到的伤害增加75%。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "SerratedArrowsPower": 25
+        },
+        "v114": {
+          "SerratedArrowsPower": 50
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "SerratedArrowsPower": 50
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "SerratedArrowsPower": 75
+          }
+        }
+      }
+    },
+    "vocab_index": 2362,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SERRATED_ARROWS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/serrated_arrows.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SHOW_OFF",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Skill",
+    "name_en": "Show Off",
+    "name_zhs": "炫技",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得5点[gold]瞄准[/gold]。\n如果本回合有非爪牙敌人死亡，则这张牌的[gold]瞄准[/gold]永久增加2点。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "获得5点[gold]瞄准[/gold]。\n如果本回合有非爪牙敌人死亡，则这张牌的[gold]瞄准[/gold]永久增加3点。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "cost、upgrade",
+    "v114_diff": {
+      "cost": {
+        "v113": 1,
+        "v114": 0
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "BaseAim": 5,
+            "AimPower": 5,
+            "ShowOffPower": 3
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "BaseAim": 5,
+            "AimPower": 5,
+            "ShowOffPower": 3
+          }
+        }
+      }
+    },
+    "vocab_index": 2363,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SHOW_OFF.png",
+    "image_source": "images/packed/card_portraits/fool/beta/show_off.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SIMPLETON",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Simpleton",
+    "name_zhs": "傻瓜",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在你的回合结束时，打出你[gold]手牌[/gold]中耗能最低的牌。",
+    "desc_upgraded_zhs": "在你的回合结束时，打出你[gold]手牌[/gold]中耗能最低的2张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "升级改为增加打出牌数，移除减费升级。",
+    "v114_diff": {
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "SimpletonPower": 1
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "SimpletonPower": 2
+          }
+        }
+      },
+      "patch_behavior": "升级改为增加打出牌数，移除减费升级。"
+    },
+    "vocab_index": 2364,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SIMPLETON.png",
+    "image_source": "images/packed/card_portraits/fool/beta/simpleton.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SKY_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Sky Shot",
+    "name_zhs": "天空射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]固有[/gold]。\n[gold]发射[/gold]一支[gold]箭矢[/gold]造成30点伤害。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "[gold]固有[/gold]。\n[gold]发射[/gold]一支[gold]箭矢[/gold]造成40点伤害。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2365,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SKY_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/sky_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SONG_PATH",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Song Path",
+    "name_zhs": "歌之道",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你获得[gold]啾 旋律[/gold]时，获得4点[gold]格挡[/gold]。",
+    "desc_upgraded_zhs": "每当你获得[gold]啾 旋律[/gold]时，获得6点[gold]格挡[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "SongPathPower": 5
+        },
+        "v114": {
+          "SongPathPower": 4
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "SongPathPower": 7
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "SongPathPower": 6
+          }
+        }
+      }
+    },
+    "vocab_index": 2366,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SONG_PATH.png",
+    "image_source": "images/packed/card_portraits/fool/beta/song_path.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SORROWFUL_STRIKE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Sorrowful Strike",
+    "name_zhs": "哀伤打击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "Deal 13 damage.\nAdd 1 [gold]Sadness[/gold] into your [gold]Hand[/gold].",
+    "desc_upgraded_zhs": "Deal 17 damage.\nAdd 1 [gold]Sadness[/gold] into your [gold]Hand[/gold].",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Damage": 13,
+          "Cards": 2
+        },
+        "v114": {
+          "Damage": 13,
+          "Cards": 1
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 17,
+            "Cards": 2
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 17,
+            "Cards": 1
+          }
+        }
+      }
+    },
+    "vocab_index": 2367,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SORROWFUL_STRIKE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/sorrowful_strike.png",
+    "image_error": null
+  },
+  {
+    "card_id": "STEADY_CADENCE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Steady Cadence",
+    "name_zhs": "平稳韵律",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成10点伤害。\n抽你的[gold]旋律[/gold]种类数张牌。",
+    "desc_upgraded_zhs": "造成13点伤害。\n抽你的[gold]旋律[/gold]种类数张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2368,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/STEADY_CADENCE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/steady_cadence.png",
+    "image_error": null
+  },
+  {
+    "card_id": "STRIKE_FOOL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "starting_deck",
+    "rarity": "Basic",
+    "card_type": "Attack",
+    "name_en": "Strike",
+    "name_zhs": "打击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成6点伤害。",
+    "desc_upgraded_zhs": "造成9点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2370,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/STRIKE_FOOL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/strike_fool.png",
+    "image_error": null
+  },
+  {
+    "card_id": "TIMBER",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Timber",
+    "name_zhs": "大树将倾",
+    "cost_base": 3,
+    "cost_upgraded": 3,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成20点伤害。\n如果这张牌杀死一个敌人，则对所有敌人造成30点伤害。",
+    "desc_upgraded_zhs": "造成25点伤害。\n如果这张牌杀死一个敌人，则对所有敌人造成35点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "修复体型膨胀药水未影响其范围伤害的错误。",
+    "v114_diff": {
+      "signature": {
+        "v113": [
+          "cmd:AttackCommand.Execute",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.TargetingAllOpponents",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:AttackCommand.get_Results",
+          "cmd:DamageCmd.Attack",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ],
+        "v114": [
+          "cmd:AttackCommand.CreateContextAsync",
+          "cmd:AttackContext.AddHit",
+          "cmd:AttackContext.DisposeAsync",
+          "cmd:CreatureCmd.Damage",
+          "cmd:CreatureCmd.TriggerAnim",
+          "cmd:VfxCmd.PlayOnCreatureCenter",
+          "cmd:VfxCmd.PlayOnSide",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ]
+      },
+      "patch_behavior": "修复体型膨胀药水未影响其范围伤害的错误。"
+    },
+    "vocab_index": 2389,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/TIMBER.png",
+    "image_source": "images/packed/card_portraits/fool/beta/timber.png",
+    "image_error": null
+  },
+  {
+    "card_id": "TRICK_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Trick Shot",
+    "name_zhs": "花样射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成12点伤害并抽2张牌。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成14点伤害并抽3张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "vars、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Damage": 12
+        },
+        "v114": {
+          "Damage": 12,
+          "Cards": 2
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 15
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 14,
+            "Cards": 3
+          }
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:ArrowCmd.PlayerHasAnyArrows",
+          "cmd:ArrowCmd.ShootArrowAtTarget",
+          "cmd:AttackCommand.FromArrow",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithAttackerAnim",
+          "cmd:AttackCommand.WithAttackerFx",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:DamageCmd.Attack",
+          "hook:GetResultLocationForCardPlay",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ],
+        "v114": [
+          "cmd:ArrowCmd.PlayerHasAnyArrows",
+          "cmd:ArrowCmd.ShootArrowAtTarget",
+          "cmd:AttackCommand.FromArrow",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithAttackerAnim",
+          "cmd:AttackCommand.WithAttackerFx",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:CardPileCmd.Draw",
+          "cmd:DamageCmd.Attack",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "050ced487f3cf4a6e37c02365bd327860d8f32b49844e1fcc6e64bb700a81462",
+          "v1140_sha256": "be12be53190c32009925c9b3646075f64e712e5635e1dd17752b38aa99e9c7fd"
+        },
+        "zhs.description": {
+          "v1130_sha256": "f9d38304566edc982a6dd69e2dba41a08237695ab2a8227700d147bfadb56a45",
+          "v1140_sha256": "acc67c19c37151ddefb7e781b1c905f9882e86c894af30c20403257110a6b8cd"
+        }
+      }
+    },
+    "vocab_index": 2390,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/TRICK_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/trick_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "TUNE",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Tune",
+    "name_zhs": "调音",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你获得[gold]叽 旋律[/gold]时，[gold]升级[/gold]你[gold]手牌[/gold]中的随机一张牌。",
+    "desc_upgraded_zhs": "每当你获得[gold]叽 旋律[/gold]时，[gold]升级[/gold]你[gold]手牌[/gold]中的随机2张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "cost、vars、upgrade、本地化文本",
+    "v114_diff": {
+      "cost": {
+        "v113": 2,
+        "v114": 1
+      },
+      "vars": {
+        "v113": {
+          "Energy": 1
+        },
+        "v114": {
+          "Cards": 1
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Energy": 1
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Cards": 2
+          }
+        }
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "a404a051122404066d9600db4df39d0eb781471d8ea24080f4a10771678b344e",
+          "v1140_sha256": "c39867d0e51ea637b8f7dda3c24c971dfd64b0947663c8d4765f46a0dc846582"
+        },
+        "zhs.description": {
+          "v1130_sha256": "4e68c6fa1ebec2850cee853b76b685edb5e670c3e22d903020f8e3c58c528a44",
+          "v1140_sha256": "21450bd8cf4eb9f8c977d7719ac3382c04226c1afdf1789d631d77b115ee38ee"
+        }
+      }
+    },
+    "vocab_index": 2391,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/TUNE.png",
+    "image_source": "images/packed/card_portraits/fool/beta/tune.png",
+    "image_error": null
+  },
+  {
+    "card_id": "TWIN_SHOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Twin Shot",
+    "name_zhs": "双重射击",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成7点伤害两次。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成10点伤害两次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "replaced",
+    "v114_diff_summary": "替换 RAPID_SHOT，发射箭矢造成 7/10 点伤害两次。",
+    "v114_diff": {},
+    "vocab_index": 2558,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/TWIN_SHOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/twin_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "UPROOT",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Uproot",
+    "name_zhs": "连根拔起",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "如果敌人处于[gold]扎穿[/gold]状态，则[gold]松脱[/gold]并给予3层[gold]易伤[/gold]。",
+    "desc_upgraded_zhs": "如果敌人处于[gold]扎穿[/gold]状态，则[gold]松脱[/gold]并给予4层[gold]易伤[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "cost、upgrade",
+    "v114_diff": {
+      "cost": {
+        "v113": 1,
+        "v114": 0
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "VulnerablePower": 4
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "VulnerablePower": 4
+          }
+        }
+      }
+    },
+    "vocab_index": 2392,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/UPROOT.png",
+    "image_source": "images/packed/card_portraits/fool/beta/uproot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "VIOLENT_CHORD",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Power",
+    "name_en": "Violent Chord",
+    "name_zhs": "暴力和弦",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "每当你获得[gold]哇 旋律[/gold]时，对所有敌人造成7点伤害。",
+    "desc_upgraded_zhs": "每当你获得[gold]哇 旋律[/gold]时，对所有敌人造成9点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "ViolentChordPower": 9
+        },
+        "v114": {
+          "ViolentChordPower": 7
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "ViolentChordPower": 12
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "ViolentChordPower": 9
+          }
+        }
+      }
+    },
+    "vocab_index": 2393,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/VIOLENT_CHORD.png",
+    "image_source": "images/packed/card_portraits/fool/beta/violent_chord.png",
+    "image_error": null
+  },
+  {
+    "card_id": "VITRIOL",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Vitriol",
+    "name_zhs": "刻薄",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "给予2层[gold]虚弱[/gold]。\n将2张[gold]悲伤[/gold]加入你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "给予3层[gold]虚弱[/gold]。\n将2张[gold]悲伤[/gold]加入你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "WeakPower": 2
+        },
+        "v114": {
+          "WeakPower": 2,
+          "Cards": 2
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "WeakPower": 3
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "WeakPower": 3,
+            "Cards": 2
+          }
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:CardPileCmd.AddGeneratedCardToCombat",
+          "cmd:CreatureCmd.TriggerAnim",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD.SADNESS",
+          "ref:POWER.WEAK_POWER"
+        ],
+        "v114": [
+          "cmd:CardPileCmd.AddGeneratedCardsToCombat",
+          "cmd:CreatureCmd.TriggerAnim",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD.SADNESS",
+          "ref:POWER.WEAK_POWER"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "bb4f50497b7982606a2cf6e051a99cb0df0acce1cb188da9807b2a220177244f",
+          "v1140_sha256": "9eb8d89329f8d32cb4a674e4ee8afdf7084a0f813d71b5ab8a336b445b49f9ee"
+        },
+        "zhs.description": {
+          "v1130_sha256": "b577572a5a72bed1cca37d6c8483c6569a4c7b0364a05271781942ee50c5899b",
+          "v1140_sha256": "9eb49184a63878bf646d7e669ead5b93b714ef2b9f9e29e2356f1e7527243d0f"
+        }
+      }
+    },
+    "vocab_index": 2394,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/VITRIOL.png",
+    "image_source": "images/packed/card_portraits/fool/beta/vitriol.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_BLAST",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Wah Blast",
+    "name_zhs": "哇 爆破",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "对所有敌人造成14点伤害。\n如果你拥有[gold]啾 旋律[/gold]或[gold]叽 旋律[/gold]，则命中两次。",
+    "desc_upgraded_zhs": "对所有敌人造成18点伤害。\n如果你拥有[gold]啾 旋律[/gold]或[gold]叽 旋律[/gold]，则命中两次。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2395,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_BLAST.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_blast.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_CHO",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Wah Cho",
+    "name_zhs": "哇 啾",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得3点[gold]格挡[/gold]。\n造成3点伤害。",
+    "desc_upgraded_zhs": "获得5点[gold]格挡[/gold]。\n造成5点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2396,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_CHO.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_cho.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_CHO_KI",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Wah Cho Ki",
+    "name_zhs": "哇 啾 叽",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成8点伤害。\n获得8点[gold]格挡[/gold]。\n抽1张牌。",
+    "desc_upgraded_zhs": "造成10点伤害。\n获得10点[gold]格挡[/gold]。\n抽2张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "DLL 的 OnPlay 改为先造成伤害再获得格挡，旧版顺序相反。",
+    "v114_diff": {
+      "cost": {
+        "v113": 1,
+        "v114": 2
+      },
+      "vars": {
+        "v113": {
+          "Damage": 9,
+          "Block": 9,
+          "Cards": 1
+        },
+        "v114": {
+          "Damage": 8,
+          "Block": 8,
+          "Cards": 1
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 12,
+            "Block": 12,
+            "Cards": 2
+          }
+        },
+        "v114": {
+          "cost": 2,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 10,
+            "Block": 10,
+            "Cards": 2
+          }
+        }
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "70cd7d26af660e06bf29803e4aadc69789532d73b5abbb7453e15da6a62dd00d",
+          "v1140_sha256": "ca0fe05ca7f8be10ee7214a5c036c8925e21c710017739f5783df5c658bd3ea2"
+        },
+        "zhs.description": {
+          "v1130_sha256": "03cd053fbea7f5fd6890c417949f4da56198595f0d0e6dc22dfa59307c83b60d",
+          "v1140_sha256": "f4703a61333943bc104fe2e233e54dd8463b1e6f0da612c57019c1251e2b752e"
+        }
+      },
+      "native_behavior": "DLL 的 OnPlay 改为先造成伤害再获得格挡，旧版顺序相反。"
+    },
+    "vocab_index": 2397,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_CHO_KI.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_cho_ki.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_HAMMER",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Wah Hammer",
+    "name_zhs": "哇 战锤",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成9点伤害。\n对处于[gold]扎穿[/gold]状态的敌人造成双倍伤害。",
+    "desc_upgraded_zhs": "造成11点伤害。\n对处于[gold]扎穿[/gold]状态的敌人造成双倍伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "upgrade",
+    "v114_diff": {
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 12
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 11
+          }
+        }
+      }
+    },
+    "vocab_index": 2398,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_HAMMER.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_hammer.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_KI",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Attack",
+    "name_en": "Wah Ki",
+    "name_zhs": "哇 叽",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成3点伤害2次。\n将你[gold]弃牌堆[/gold]中的一张牌放到你的[gold]抽牌堆[/gold]顶。",
+    "desc_upgraded_zhs": "造成4点伤害2次。\n将你[gold]弃牌堆[/gold]中的一张牌放到你的[gold]抽牌堆[/gold]顶。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "vars、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Damage": 2,
+          "HitCount": 2,
+          "Cards": 1,
+          "Energy": 1
+        },
+        "v114": {
+          "Damage": 3,
+          "HitCount": 2
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 4,
+            "HitCount": 2,
+            "Cards": 1,
+            "Energy": 1
+          }
+        },
+        "v114": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "Damage": 4,
+            "HitCount": 2
+          }
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:AttackCommand.Execute",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithHitCount",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:DamageCmd.Attack",
+          "cmd:MelodyCmd.PlayMelodyVfx",
+          "cmd:PowerCmd.Apply",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:POWER.DRAW_CARDS_NEXT_TURN_POWER",
+          "ref:POWER.ENERGY_NEXT_TURN_POWER"
+        ],
+        "v114": [
+          "cmd:AttackCommand.Execute",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithHitCount",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:CardPileCmd.Add",
+          "cmd:CardSelectCmd.FromCombatPile",
+          "cmd:DamageCmd.Attack",
+          "cmd:MelodyCmd.PlayMelodyVfx",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "d698095a17d00224fa16a1fe56b013950e8b89b1825ee710b207f1584c9660af",
+          "v1140_sha256": "bea8c6145f6bc1214e83442406fc1293537482ba8e8c79fe33ea642849534376"
+        },
+        "zhs.description": {
+          "v1130_sha256": "0bba75821d9fa45cf6c79230e847aa22b6da909ce19be959aea445657d44b055",
+          "v1140_sha256": "7c0cd27179b5412ce3358e519cb4ad7ac3a78522088cb98f43a7cc45404d8752"
+        }
+      }
+    },
+    "vocab_index": 2399,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_KI.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_ki.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_SWEEP",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Wah Sweep",
+    "name_zhs": "哇 横扫",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "对所有敌人造成8点伤害。",
+    "desc_upgraded_zhs": "对所有敌人造成11点伤害。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2400,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_SWEEP.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_sweep.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_SYMPHONY",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Attack",
+    "name_en": "Wah Symphony",
+    "name_zhs": "哇 交响乐",
+    "cost_base": 2,
+    "cost_upgraded": 2,
+    "max_upgrade": 1,
+    "desc_base_zhs": "对所有敌人造成6点伤害。\n你的每一张有“啾”或“叽”的牌，使造成的伤害增加4点。",
+    "desc_upgraded_zhs": "对所有敌人造成6点伤害。\n你的每一张有“啾”或“叽”的牌，使造成的伤害增加6点。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "伤害只按啾、叽牌增加，移除对哇牌的计数。",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "6e9c7d928bba634c96b305ea157133c40a5dc1cf707042687643b7d8b2228b23",
+          "v1140_sha256": "96ec2ea4d631731a30817b182b77972a3e35103da6c59d7703064c41e2bfd0f5"
+        },
+        "zhs.description": {
+          "v1130_sha256": "57719905a50f44794bd9a4f5f3946c9d8fae67d3f7c74925f5519fabc0aa70bd",
+          "v1140_sha256": "d31f88160dd6dbc46a249c7d9b84934ab23ea536a0ba18f25f10a6bd2d60d245"
+        }
+      },
+      "patch_behavior": "伤害只按啾、叽牌增加，移除对哇牌的计数。"
+    },
+    "vocab_index": 2401,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_SYMPHONY.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_symphony.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WAH_TOUCH",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Common",
+    "card_type": "Attack",
+    "name_en": "Wah Touch",
+    "name_zhs": "哇 触碰",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成6点伤害。\n给予1层[gold]易伤[/gold]。",
+    "desc_upgraded_zhs": "造成8点伤害。\n给予2层[gold]易伤[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2402,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WAH_TOUCH.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wah_touch.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WHISTLING_ARROWS",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Whistling Arrows",
+    "name_zhs": "呼哨箭矢",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得3点[gold]格挡[/gold]。\n每当你[gold]发射[/gold]一支[gold]箭矢[/gold]时，将这张牌从[gold]弃牌堆[/gold]返回你的[gold]手牌[/gold]。",
+    "desc_upgraded_zhs": "获得4点[gold]格挡[/gold]。\n每当你[gold]发射[/gold]一支[gold]箭矢[/gold]时，将这张牌从[gold]弃牌堆[/gold]返回你的[gold]手牌[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2404,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WHISTLING_ARROWS.png",
+    "image_source": "images/packed/card_portraits/fool/beta/whistling_arrows.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WREST",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Wrest",
+    "name_zhs": "拧下",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "如果敌人处于[gold]扎穿[/gold]状态，则[gold]松脱[/gold]并抽2张牌。",
+    "desc_upgraded_zhs": "如果敌人处于[gold]扎穿[/gold]状态，则[gold]松脱[/gold]并抽3张牌。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2405,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WREST.png",
+    "image_source": "images/packed/card_portraits/fool/beta/wrest.png",
+    "image_error": null
+  },
+  {
+    "card_id": "YAH",
+    "pool_type": "main",
+    "singleplayer_obtainable": true,
+    "singleplayer_availability": "reward_or_shop",
+    "rarity": "Rare",
+    "card_type": "Power",
+    "name_en": "Yah!",
+    "name_zhs": "呀！",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "你每回合第一次让[gold]箭矢[/gold][gold]松脱[/gold]时，获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "desc_upgraded_zhs": "你每回合第一次让[gold]箭矢[/gold][gold]松脱[/gold]时，获得[img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img][img]res://images/packed/sprite_fonts/fool_energy_icon.png[/img]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "b7fe41264714ecce035113d81207f8e527a26abb19f4dd6d9c3e94ca23dab3bf",
+          "v1140_sha256": "20ac799dce506641a6ad62581cbffe37fe6ad6d2b41044c509209ed5d7791041"
+        }
+      }
+    },
+    "vocab_index": 2406,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/YAH.png",
+    "image_source": "images/packed/card_portraits/fool/beta/yah.png",
+    "image_error": null
+  },
+  {
+    "card_id": "YOGA",
+    "pool_type": "main",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "multiplayer_only",
+    "rarity": "Uncommon",
+    "card_type": "Skill",
+    "name_en": "Yoga",
+    "name_zhs": "瑜伽",
+    "cost_base": 1,
+    "cost_upgraded": 1,
+    "max_upgrade": 1,
+    "desc_base_zhs": "所有玩家获得6点[gold]拉伸[/gold]。",
+    "desc_upgraded_zhs": "所有玩家获得8点[gold]拉伸[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2407,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/YOGA.png",
+    "image_source": "images/packed/card_portraits/fool/beta/yoga.png",
+    "image_error": null
+  },
+  {
+    "card_id": "JOY",
+    "pool_type": "generated",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "Joy",
+    "name_zhs": "喜悦",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]。\n抽1张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]。\n抽1张牌。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2330,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/JOY.png",
+    "image_source": "images/packed/card_portraits/token/beta/joy.png",
+    "image_error": null
+  },
+  {
+    "card_id": "SADNESS",
+    "pool_type": "generated",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Status",
+    "card_type": "Status",
+    "name_en": "Sadness",
+    "name_zhs": "悲伤",
+    "cost_base": -1,
+    "cost_upgraded": null,
+    "max_upgrade": 0,
+    "desc_base_zhs": "[gold]不能被打出[/gold]。\n[gold]保留[/gold]。",
+    "desc_upgraded_zhs": null,
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2360,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/SADNESS.png",
+    "image_source": "images/packed/card_portraits/status/beta/sadness.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_SHOT",
+    "pool_type": "generated",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Attack",
+    "name_en": "The Shot",
+    "name_zhs": "全力射击",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成20点伤害。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "[gold]发射[/gold]一支[gold]箭矢[/gold]造成25点伤害。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "reworked",
+    "v114_diff_summary": "cost、keywords、vars、upgrade、signature、本地化文本",
+    "v114_diff": {
+      "cost": {
+        "v113": 1,
+        "v114": 0
+      },
+      "keywords": {
+        "v113": [],
+        "v114": [
+          "Exhaust"
+        ]
+      },
+      "vars": {
+        "v113": {
+          "CalculationBase": 0,
+          "ExtraDamage": 10,
+          "CalculatedDamage": 0
+        },
+        "v114": {
+          "Damage": 20
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 1,
+          "star_cost": -1,
+          "keywords": [],
+          "vars": {
+            "CalculationBase": 0,
+            "ExtraDamage": 13,
+            "CalculatedDamage": 0
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Damage": 25
+          }
+        }
+      },
+      "signature": {
+        "v113": [
+          "cmd:ArrowCmd.PlayerHasAnyArrows",
+          "cmd:ArrowCmd.ShootArrowAtTarget",
+          "cmd:AttackCommand.FromArrow",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithAttackerAnim",
+          "cmd:AttackCommand.WithAttackerFx",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:DamageCmd.Attack",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD.FLORESCENCE"
+        ],
+        "v114": [
+          "cmd:ArrowCmd.PlayerHasAnyArrows",
+          "cmd:ArrowCmd.ShootArrowAtTarget",
+          "cmd:AttackCommand.FromArrow",
+          "cmd:AttackCommand.FromCard",
+          "cmd:AttackCommand.Targeting",
+          "cmd:AttackCommand.WithAttackerAnim",
+          "cmd:AttackCommand.WithAttackerFx",
+          "cmd:AttackCommand.WithHitFx",
+          "cmd:DamageCmd.Attack",
+          "hook:OnPlay",
+          "hook:OnUpgrade"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "4eed0bf369523d5f220624e37bdcb4bf0e57bf42736c6ff558f07d61dff7ef3a",
+          "v1140_sha256": "8e40c1a40bbeca0bdc4bcb4b540f332332f56c287c99c8c179b3bd7fbff81acc"
+        },
+        "zhs.description": {
+          "v1130_sha256": "9684cc50ac47d1ede4044556a7020b333d4b0b8ef1c7409733ac5db799dab4d5",
+          "v1140_sha256": "1af258e0f4bc51802c9406b0be6229394194418344c209673df14ff7aa1ed4dd"
+        }
+      }
+    },
+    "vocab_index": 2384,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_SHOT.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_shot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "DEATH",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "Death",
+    "name_zhs": "死神",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "给予66层[gold]灾厄[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "给予81层[gold]灾厄[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "DoomPower": 75
+        },
+        "v114": {
+          "DoomPower": 66
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "DoomPower": 99
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "DoomPower": 81
+          }
+        }
+      },
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "996c2a4738b1d53b651237120f2d411132ddbe5647660b8093bfa187bcc1c08d",
+          "v1140_sha256": "230fa871b2ee40be407d51950fa5c40c31d1a32a696d9b7cf107e84192e65df8"
+        },
+        "zhs.title": {
+          "v1130_sha256": "47c31d685ea56dd43d49cb3fa48701686542bf25799eb1c496318ae125543461",
+          "v1140_sha256": "485a0780ac5ab3b2bf3150bd52123c6dace65b433d283c79c95a7cda135c15de"
+        }
+      }
+    },
+    "vocab_index": 2307,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/DEATH.png",
+    "image_source": "images/packed/card_portraits/token/beta/death.png",
+    "image_error": null
+  },
+  {
+    "card_id": "JUDGEMENT",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "Judgement",
+    "name_zhs": "审判",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "如果目标敌人的生命值小于等于30点，则将其生命值变为0。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "如果目标敌人的生命值小于等于40点，则将其生命值变为0。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2331,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/JUDGEMENT.png",
+    "image_source": "images/packed/card_portraits/token/beta/judgement.png",
+    "image_error": null
+  },
+  {
+    "card_id": "JUSTICE",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Attack",
+    "name_en": "Justice",
+    "name_zhs": "正义",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成30点伤害。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "造成35点伤害。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2332,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/JUSTICE.png",
+    "image_source": "images/packed/card_portraits/token/beta/justice.png",
+    "image_error": null
+  },
+  {
+    "card_id": "STRENGTH",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "Strength",
+    "name_zhs": "力量",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得4点[gold]力量[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "获得5点[gold]力量[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2369,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/STRENGTH.png",
+    "image_source": "images/packed/card_portraits/token/beta/strength.png",
+    "image_error": null
+  },
+  {
+    "card_id": "TEMPERANCE",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "Temperance",
+    "name_zhs": "节制",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得20点[gold]格挡[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "获得25点[gold]格挡[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Block": 30
+        },
+        "v114": {
+          "Block": 20
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Block": 35
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Block": 25
+          }
+        }
+      }
+    },
+    "vocab_index": 2371,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/TEMPERANCE.png",
+    "image_source": "images/packed/card_portraits/token/beta/temperance.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_CHARIOT",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Attack",
+    "name_en": "The Chariot",
+    "name_zhs": "战车",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "对所有敌人造成25点伤害。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "对所有敌人造成30点伤害。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2372,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_CHARIOT.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_chariot.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_DEVIL",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Devil",
+    "name_zhs": "恶魔",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]消耗[/gold]你的[gold]手牌[/gold]。\n每如此[gold]消耗[/gold]一张牌，打出你[gold]抽牌堆[/gold]顶的一张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "[gold]消耗[/gold]你的[gold]手牌[/gold]。\n每如此[gold]消耗[/gold]一张牌，[gold]升级[/gold]并打出你[gold]抽牌堆[/gold]顶的一张牌。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "a349d6611cfdf3f3942060d46e628abd1f5b1e55335de63bdab2d4b599243b80",
+          "v1140_sha256": "3a419efe2813a591f8345061c568b809297e9cb855d8199184b1a8acd4a0fa70"
+        }
+      }
+    },
+    "vocab_index": 2373,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_DEVIL.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_devil.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_EMPEROR",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Emperor",
+    "name_zhs": "皇帝",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Energy": 7
+        },
+        "v114": {
+          "Energy": 3
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Energy": 9
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Energy": 4
+          }
+        }
+      }
+    },
+    "vocab_index": 2374,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_EMPEROR.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_emperor.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_EMPRESS",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Empress",
+    "name_zhs": "女皇",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "给予3层[gold]虚弱[/gold]。\n给予3层[gold]易伤[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "给予4层[gold]虚弱[/gold]。\n给予4层[gold]易伤[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2375,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_EMPRESS.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_empress.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_FOOL",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Fool",
+    "name_zhs": "愚者",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "打出你[gold]手牌[/gold]中的随机2张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "打出你[gold]手牌[/gold]中的随机3张牌。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "不再打出不可打出的卡牌。",
+    "v114_diff": {
+      "patch_behavior": "不再打出不可打出的卡牌。"
+    },
+    "vocab_index": 2376,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_FOOL.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_fool.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_HANGED_MAN",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Hanged Man",
+    "name_zhs": "倒吊人",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "失去6点生命。\n在本回合结束后，额外进行一个回合。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "失去3点生命。\n在本回合结束后，额外进行一个回合。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2377,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_HANGED_MAN.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_hanged_man.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_HERMIT",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Hermit",
+    "name_zhs": "隐者",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "丢弃一张牌。\n抽3张牌。\n被如此丢弃的[gold]诅咒[/gold]牌会被[gold]消耗[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "丢弃一张牌。\n抽4张牌。\n被如此丢弃的[gold]诅咒[/gold]牌会被[gold]消耗[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "Cards": 2
+        },
+        "v114": {
+          "Cards": 3
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Cards": 3
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "Cards": 4
+          }
+        }
+      }
+    },
+    "vocab_index": 2378,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_HERMIT.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_hermit.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_HIEROPHANT",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Hierophant",
+    "name_zhs": "教皇",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "将3张随机无色牌加入你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "将4张随机无色牌加入你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "移除生成卡当回合的减费。",
+    "v114_diff": {
+      "signature": {
+        "v113": [
+          "cmd:CardPileCmd.AddGeneratedCardToCombat",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD_POOL.COLORLESS_CARD_POOL"
+        ],
+        "v114": [
+          "cmd:CardPileCmd.AddGeneratedCardsToCombat",
+          "hook:OnPlay",
+          "hook:OnUpgrade",
+          "ref:CARD_POOL.COLORLESS_CARD_POOL"
+        ]
+      },
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "5ca809665c74b8cf585f2fd6c12707c803d63af98bf96a0016c2a996da9cce04",
+          "v1140_sha256": "aa18957d1e8706e7d1bd75228bb11fcb61f5718a5d607bcd29e48624d097f698"
+        },
+        "zhs.description": {
+          "v1130_sha256": "178800d1f1a93f87748890d996a3d0867972ff720066156bb086a577a25c16af",
+          "v1140_sha256": "297ef9696c6372f719438815b07dbdc93eb879a1ff9c3ac59da13c6be67f3dcf"
+        }
+      },
+      "patch_behavior": "移除生成卡当回合的减费。"
+    },
+    "vocab_index": 2379,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_HIEROPHANT.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_hierophant.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_HIGH_PRIESTESS",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The High Priestess",
+    "name_zhs": "女祭司",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "[gold]保留[/gold]。\n抽4张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "[gold]保留[/gold]。\n抽5张牌。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2380,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_HIGH_PRIESTESS.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_high_priestess.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_LOVERS",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Lovers",
+    "name_zhs": "恋人",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "用其他角色的牌填满你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "用升级过的其他角色的牌填满你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "text_changed",
+    "v114_diff_summary": "本地化文本",
+    "v114_diff": {
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "fca1d00dc26dc96e86484bc4201b6f097f1b65610b58334baaeea4daaccb3f42",
+          "v1140_sha256": "4bfb29487d0dd296c0a5b21cf38c66e1025ca71be126882346c195d772cab457"
+        }
+      }
+    },
+    "vocab_index": 2381,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_LOVERS.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_lovers.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_MAGICIAN",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Magician",
+    "name_zhs": "魔术师",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "获得3个充能球位。\n[gold]生成[/gold]3个随机充能球。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "获得4个充能球位。\n[gold]生成[/gold]4个随机充能球。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2382,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_MAGICIAN.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_magician.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_MOON",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Moon",
+    "name_zhs": "月亮",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "用[gold]小刀[/gold]填满你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "用[gold]小刀+[/gold]填满你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2383,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_MOON.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_moon.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_STAR",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Star",
+    "name_zhs": "星星",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "在下个回合获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]并抽3张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "在下个回合获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]并抽4张牌。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2385,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_STAR.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_star.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_SUN",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The Sun",
+    "name_zhs": "太阳",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "抽2张牌。\n获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]。\n在你的[gold]抽牌堆[/gold]中加入2张[gold]煤灰[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "抽3张牌。\n获得[img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img][img]res://images/packed/sprite_fonts/colorless_energy_icon.png[/img]。\n在你的[gold]抽牌堆[/gold]中加入2张[gold]煤灰[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "behavior_changed",
+    "v114_diff_summary": "改为将两张煤灰放入抽牌堆，原效果向弃牌堆放入一张。",
+    "v114_diff": {
+      "localization": {
+        "eng.description": {
+          "v1130_sha256": "153960a8a270c44ab7d659151076cd1e0384497b3f182d67af9cc478eb47e520",
+          "v1140_sha256": "186f6128958eee9c5c117e77b276cc8d412831e573bfb1f1ee65c53a875a9779"
+        },
+        "zhs.description": {
+          "v1130_sha256": "0f2ce64b60bec96b4485462244fee2338629585f066357008807e90511d13bce",
+          "v1140_sha256": "50084fb7725f10093c441c04b73971c1e255113f17caefaeeeed33cf2baef637"
+        }
+      },
+      "patch_behavior": "改为将两张煤灰放入抽牌堆，原效果向弃牌堆放入一张。"
+    },
+    "vocab_index": 2386,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_SUN.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_sun.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_TOWER",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Attack",
+    "name_en": "The Tower",
+    "name_zhs": "高塔",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "造成1×当前楼层数的伤害。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "造成2×当前楼层数的伤害。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "stat_changed",
+    "v114_diff_summary": "vars、upgrade、本地化文本",
+    "v114_diff": {
+      "vars": {
+        "v113": {
+          "CalculationBase": 0,
+          "ExtraDamage": 2,
+          "CalculatedDamage": 0
+        },
+        "v114": {
+          "CalculationBase": 0,
+          "ExtraDamage": 1,
+          "CalculatedDamage": 0
+        }
+      },
+      "upgrade": {
+        "v113": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "CalculationBase": 0,
+            "ExtraDamage": 3,
+            "CalculatedDamage": 0
+          }
+        },
+        "v114": {
+          "cost": 0,
+          "star_cost": -1,
+          "keywords": [
+            "Exhaust"
+          ],
+          "vars": {
+            "CalculationBase": 0,
+            "ExtraDamage": 2,
+            "CalculatedDamage": 0
+          }
+        }
+      },
+      "localization": {
+        "zhs.description": {
+          "v1130_sha256": "fd00afdf6b21347c5609b02e21d3c0f31e8fc3561fc102291e99d3d66b299bef",
+          "v1140_sha256": "76dab91a964a3b95c8012fdf9373f7bf1fab77ca805dcd2e8d1d5e533d92ab6e"
+        },
+        "zhs.title": {
+          "v1130_sha256": "c11c4c22404af24f737998cbaa8fbb1d5ea7721623f65ca81f5cd992b3ef631c",
+          "v1140_sha256": "ad36b746d7f9be68c16bf5c5fd110e3e323b2cc3a7e4ca0427aa8e0a9c8ee601"
+        }
+      }
+    },
+    "vocab_index": 2387,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_TOWER.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_tower.png",
+    "image_error": null
+  },
+  {
+    "card_id": "THE_WORLD",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "The World",
+    "name_zhs": "世界",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "将你[gold]弃牌堆[/gold]中的随机5张牌放入你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "将你[gold]弃牌堆[/gold]中的随机7张牌放入你的[gold]手牌[/gold]。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2388,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/THE_WORLD.png",
+    "image_source": "images/packed/card_portraits/token/beta/the_world.png",
+    "image_error": null
+  },
+  {
+    "card_id": "WHEEL_OF_FORTUNE",
+    "pool_type": "token_tarot",
+    "singleplayer_obtainable": false,
+    "singleplayer_availability": "combat_generated",
+    "rarity": "Token",
+    "card_type": "Skill",
+    "name_en": "Wheel of Fortune",
+    "name_zhs": "命运之轮",
+    "cost_base": 0,
+    "cost_upgraded": 0,
+    "max_upgrade": 1,
+    "desc_base_zhs": "丢弃你的[gold]手牌[/gold]。\n抽7张牌。\n[gold]消耗[/gold]。",
+    "desc_upgraded_zhs": "丢弃你的[gold]手牌[/gold]。\n抽9张牌。\n[gold]消耗[/gold]。",
+    "description_resolution_issues": {},
+    "v114_change_type": "unchanged",
+    "v114_diff_summary": "",
+    "v114_diff": {},
+    "vocab_index": 2403,
+    "is_unk_in_model": false,
+    "image_path": "data/fool_v114_card_assets/images/WHEEL_OF_FORTUNE.png",
+    "image_source": "images/packed/card_portraits/token/beta/wheel_of_fortune.png",
+    "image_error": null
+  }
+]
